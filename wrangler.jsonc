@@ -1,4 +1,3 @@
-@"
 {
   "name": "livestrongdiewell",
   "compatibility_date": "2026-11-27",
@@ -6,4 +5,3 @@
     "directory": "./public"
   }
 }
-"@ | Set-Content wrangler.jsonc
