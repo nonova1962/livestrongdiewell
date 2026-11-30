@@ -1,0 +1,7 @@
+baseURL = "https://livestrongdiewell.org/"
+languageCode = "en-us"
+title = "Live Strong Die Well"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "dark"
